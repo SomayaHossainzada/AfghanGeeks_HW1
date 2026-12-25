@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color: #dbdbdd;
+    
+}
+div{
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction:column;
+   height:400px;
+   padding:20px;
+   
+   
+}
+h1, h2{
+    border:2px dashed #3e5cbd;
+    padding:20px 40px;
+    margin:20px;
+    border-radius:10px;
+}
+p{
+    background-color: #3e5cbd;
+    border:1px dashed #fff;
+    margin-top:20px;
+    padding:12px;
+    font-size:18px;
+}
